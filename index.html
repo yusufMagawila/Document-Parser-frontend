@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- 
+      CRITICAL: Load the main PDF.js library via CDN. 
+      This makes the 'pdfjsLib' object available globally on 'window'. 
+      The worker script is referenced dynamically within the React code.
+    -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.js"></script>
+
+    <!-- Tailwind CSS for styling (assuming you use it) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>CCM Document Parser</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
